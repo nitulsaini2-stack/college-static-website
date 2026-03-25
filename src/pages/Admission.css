@@ -1,0 +1,215 @@
+/* General Page Styles */
+.admission-container {
+    margin: 0 auto;
+    padding: 40px 20px;
+    background-color: #f4f7fa;
+  }
+  
+  .page-title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    font-weight: 600;
+  }
+  
+  /* Tab Styles */
+  .nav-pills .nav-link {
+    color: #34495e;
+    background-color: #ecf0f1;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 15px;
+    font-size: 1.1rem;
+  }
+  
+  .nav-pills .nav-link.active {
+    color: #fff;
+    background-color: #3498db;
+    font-weight: 600;
+  }
+  
+  /* Admission Process Section */
+  .admission-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  
+  .admission-img {
+    flex: 1;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  .social-icons svg {
+    margin: 0 22px 0 0;
+}
+  .admission-points {
+    flex: 2;
+    list-style-type: decimal;
+    padding-left: 20px;
+    font-size: 1.1rem;
+    color: #2c3e50;
+  }
+  
+  .admission-points li {
+    list-style: none;
+    padding-left: 20px;
+    position: relative;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+  
+  .admission-points li:before {
+    content: '→';
+    position: absolute;
+    left: -30px;
+    color: #3498db;
+    font-size: 3rem;
+    transition: transform 0.3s ease;
+    top: -30px;
+  }
+  
+  .admission-points  li:hover:before {
+    transform: translateX(10px);
+  }
+
+  .contact-box {
+    min-height: 189px;
+    border-radius: 8px;
+    background-color: #e7e9f3;
+    padding: 10px;
+    position: sticky;
+    top: 20%
+  }
+  .menu-tab {
+    position: sticky;
+    top: 20%;
+}
+  
+  .contact-info h4 {
+    color: #3498db;
+  }
+  
+  .contact-info .social-icons {
+    display: flex;
+    gap: 10px;
+    font-size: 1.5rem;
+  }
+  
+  .contact-info .social-icons svg {
+    cursor: pointer;
+    transition: color 0.3s;
+  }
+  
+  .contact-info .social-icons svg:hover {
+    color: #3498db;
+  }
+  
+  /* Registration Form */
+  .registration-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  .registration-form > div {
+    margin-bottom: 20px;
+}
+  
+  .registration-form .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .registration-form .form-control {
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+  }
+  
+  .registration-form .form-control:focus {
+    border-color: #3498db;
+  }
+  
+  .registration-form .btn-submit {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+  }
+  
+  .registration-form .btn-submit:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Helpline Contact Section */
+  .helpline-contact {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+  
+  .helpline-contact h5 {
+    color: #3498db;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .helpline-contact p {
+    color: #2c3e50;
+  }
+  
+  img.course-img {
+    margin: 0 auto;
+    align-items: self-end;
+    display: flex;
+    margin-bottom: 20px;
+  }
+  h2.c-title {
+    font-weight: bold;
+    margin-bottom: 25px;
+  }
+  .c-description {
+    margin-bottom: 20px;
+    line-height: 30px;
+    text-align: justify;
+  }
+  .details {
+    line-height: 30px;
+  }
+  .details h5 {
+    font-weight: bold;
+    margin-top: 30px;
+  }
+  .details h6 {
+    font-weight: bold;
+  }
+  .details hr {
+    border: 1px solid red;
+  }
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .admission-content {
+      flex-direction: column;
+    }
+  
+    .admission-img {
+      margin-bottom: 20px;
+    }
+  
+    .admission-points {
+      padding-left: 10px;
+    }
+  
+    .contact-info .box {
+      margin-bottom: 15px;
+    }
+  }
+  

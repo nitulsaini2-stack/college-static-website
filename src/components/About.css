@@ -1,0 +1,54 @@
+/* AboutUs.css */
+.about-us {
+    padding: 60px 0;
+    background-color: #f8f9fa; /* Light background */
+  }
+  
+  .about-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #343a40; /* Dark text color */
+    margin-bottom: 20px;
+  }
+  
+  .about-description {
+    font-size: 18px;
+    color: #6c757d; /* Light gray text color */
+    margin-bottom: 30px;
+  }
+  
+  .about-image {
+    border-radius: 8px; /* Rounded corners for the image */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Light shadow effect */
+  }
+  
+  .btn-primary {
+    background-color: #007bff; /* Bootstrap primary color */
+    border-color: #007bff;
+  }
+  
+  .btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .about-us {
+      padding: 40px 0;
+    }
+  
+    .about-title {
+      font-size: 30px;
+    }
+  
+    .about-description {
+      font-size: 16px;
+    }
+  
+    .about-image {
+      width: 100%;
+      height: auto;
+    }
+  }
+  

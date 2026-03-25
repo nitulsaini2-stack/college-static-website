@@ -1,0 +1,46 @@
+.facilities-container {
+  padding: 50px 0;
+  background-color: #f8f9fa;
+}
+
+.facility-row {
+  margin-bottom: 50px;
+  display: flex;
+  align-items: flex-start; 
+}
+
+.facility-image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  height: 250px;
+}
+
+.facility-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.facility-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.facility-description {
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+@media (max-width: 767px) {
+  .facility-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .facility-image img {
+    width: 100%;
+    height: auto;
+  }
+}

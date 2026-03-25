@@ -1,0 +1,38 @@
+.contact-container {
+    margin-top: 50px;
+  }
+  
+  .contact-map iframe {
+    border-radius: 8px;
+  }
+  
+  .contact-details {
+    padding: 20px;
+  }
+  
+  .contact-details h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  
+  .contact-details p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  .social-icons a {
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+  }
+  
+  .social-icons a:hover {
+    color: #007bff;
+  }
+  
+  @media (max-width: 767px) {
+    .contact-container {
+      padding: 20px;
+    }
+  }
+  

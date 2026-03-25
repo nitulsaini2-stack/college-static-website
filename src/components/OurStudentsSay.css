@@ -1,0 +1,95 @@
+/* OurStudentsSay.css */
+.our-students-say {
+    background-color: #f8f9fa; /* Light background color */
+    border-top: 1px solid black; /* Add the 1px solid black border on top */
+    padding-top: 20px; /* Add padding on top to make the border visible */
+  }
+  
+  .section-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #343a40; /* Dark text color */
+  }
+  
+  .carousel-container {
+    position: relative;
+  }
+  
+  .carousel-testimonial {
+    text-align: center;
+    padding: 30px;
+    background-color: #ffffff; /* White background for the testimonial */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .testimonial-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Add space between image and text */
+  }
+  
+  .student-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Ensure the image covers the square */
+    border-radius: 10px; /* Optionally add rounded corners to the image */
+  }
+  
+  .testimonial-text {
+    max-width: 500px; /* Limit the width of the text for better readability */
+  }
+  
+  .student-feedback {
+    font-size: 18px;
+    color: #6c757d;
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+  
+  .student-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #007bff;
+  }
+  
+  .student-course {
+    font-size: 16px;
+    color: #6c757d;
+  }
+  
+  /* Customize the carousel navigation buttons */
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-color: #007bff; /* Blue color for the arrows */
+  }
+  
+  .carousel-indicators li {
+    background-color: #007bff; /* Blue color for the indicators */
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .carousel-testimonial {
+      padding: 20px;
+    }
+  
+    .section-title {
+      font-size: 30px;
+    }
+  
+    .student-feedback {
+      font-size: 16px;
+    }
+  
+    .testimonial-content {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .student-photo {
+      margin-bottom: 20px; /* Space between the image and text */
+    }
+  }
+  

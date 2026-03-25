@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.home-page .container {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.home-page .container-fluid {
+  max-width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.home-page {
+  margin: 0;
+  padding: 100px 0 0 0;
+}
+
+.pages {
+  margin: 0 15px !important;
+}
+
+.text-justify{
+  text-align: justify
+}
+
+footer {
+  background-color: #343a40;
+  color: #fff;
+  padding: 20px 0;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+.scholarships-container h6{
+  font-weight: bold;
+}

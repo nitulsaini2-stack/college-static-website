@@ -1,0 +1,147 @@
+/* src/components/Header.css */
+
+/* Red strip above header */
+.header-strip {
+    background-color: #E41937;
+    color: white;
+    padding: 10px 0;
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+  }
+  
+  /* Flexbox layout for left and right content */
+  .header-strip .d-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* Left side contact info (phone and email) */
+  .contact-info {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin-left: 35px;
+  }
+  
+  .contact-info .divider {
+    margin: 0 5px;
+    color: white;
+  }
+  
+  /* Right side links */
+  .header-links {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin-right: 35px;
+  }
+  
+  .header-links a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .header-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .header-links .divider {
+    margin: 0 10px;
+    color: white;
+  }
+  
+  /* Ensure main navbar has enough margin from the red strip */
+  .main-navbar {
+    margin-top: 40px; /* Adjust to your preference */
+    border-bottom: 2px solid #1F386B;
+  }
+
+/* Ensure the dropdown menu appears below the parent item */
+.navbar-nav .nav-item-dropdown {
+    position: relative;
+    padding: 0 16px;
+  }
+  
+  /* Dropdown items should appear with the same color as other nav links */
+  .navbar-nav .dropdown-toggle {
+    color: #fff; /* Match the color of other nav items */
+    text-decoration: none;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  
+  /* Ensure the menu items are consistent with the navbar */
+
+  .navbar-nav .dropdown-menu {
+    background-color: white; /* White background for dropdown */
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2); /* Dropdown shadow */
+    border: none; /* Remove default border */
+    display: none; /* Initially hide the dropdown */
+  }
+  
+  /* Remove the default blue hover effect */
+  .navbar-nav .dropdown-item {
+    color: #000;
+    background-color: #fff; /* Match the navbar background */
+  }
+  
+  /* Hover effect on dropdown items */
+  .navbar-nav .dropdown-item:hover {
+    background-color: #000; /* Light background on hover */
+    color: #fff; 
+  }
+  
+  /* Style for nav items */
+  
+  .navbar-nav .nav-link:hover {
+    color: #007bff; /* Color when hovering over main nav links */
+  }
+  
+  /* Style for active menu item */
+  .navbar-nav .nav-link.active, 
+  .navbar-nav .dropdown-item.active {
+    background-color: #1F386B; /* Active item background */
+    color: white; /* Active item text color */
+  }
+  
+  /* Optional: Ensure the dropdown doesn't overlap other elements when expanding */
+  .navbar-nav .nav-item-dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  .navbar-nav .nav-item-dropdown:hover {
+    background-color: #fff;
+    color: #000;
+    border-radius: 30px;
+    padding: 0px 16px;
+  }
+
+  .navbar-nav .nav-item-dropdown:hover button{
+    color: #000
+  }
+
+  .navbar-nav .nav-link {
+    color: white; /* Default text color */
+    border-radius: 30px;
+    padding: 8px 16px !important;
+  }
+  
+  /* Hover effect for nav links */
+  .navbar-nav .nav-link:hover {
+    background-color: #fff;
+    color: #000;
+  }
+  
+  /* Active menu item (selected) */
+  .navbar-nav .nav-link.active {
+    background-color: #fff; /* Active item background */
+    color: #000; /* Active item text color */
+  }
+  
+  .navbar-nav .nav-item-dropdown .dropdown-item.active {
+    background-color: #fff; /* Active dropdown item background */
+    color: #000; /* Active dropdown item text color */
+  }
+  

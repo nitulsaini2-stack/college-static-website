@@ -1,0 +1,80 @@
+/* src/components/PopularCoursesSection.css */
+
+.popular-courses-section {
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+  }
+  
+  .popular-courses-section .overlay {
+    background-color: rgba(0, 0, 0, 0.8); /* Adding overlay to darken the background */
+    padding: 60px 0;
+  }
+
+  .title-description-row {
+    margin-bottom: 50px; /* Adds space between the title section and the courses row */
+  }
+  
+  .section-title {
+    font-size: 36px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .title-part {
+    font-weight: bold;
+  }
+  
+  .section-description {
+    font-size: 18px;
+    text-align: center;
+    color: #f0f0f0;
+    margin-bottom: 30px;
+  }
+  
+  
+  .course-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .course-box:hover {
+    transform: translateY(-5px); /* Slight hover effect */
+  }
+  
+  .course-box img {
+    max-height: 200px;
+    min-height: 200px;
+    object-fit: cover;
+    width: 100%;
+  }
+  
+  .course-box .btn {
+    background-color: #1F386B;
+    border: none;
+  }
+  
+  .course-box .btn:hover {
+    background-color: #1a2a4b;
+  }
+  
+  /* For responsive design */
+  @media (max-width: 768px) {
+    .course-box-container {
+      margin-bottom: 20px;
+    }
+  
+    .section-title {
+      font-size: 28px;
+    }
+  
+    .section-description {
+      font-size: 16px;
+    }
+  }
+  

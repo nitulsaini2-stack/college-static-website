@@ -1,0 +1,26 @@
+/* src/components/Carousel.css */
+  
+  .carousel-item img {
+    height: 500px;
+    object-fit: cover; /* Ensures the image covers the area of the carousel */
+  }
+  
+  .carousel-caption h3 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Shadow effect for text */
+  }
+  
+  .carousel-caption p {
+    font-size: 1.2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Shadow effect for text */
+  }
+  
+  .carousel-indicators li {
+    background-color: #1f386b; /* Custom indicator color */
+  }
+  
+  .carousel-indicators .active {
+    background-color: #ff5733; /* Custom active indicator color */
+  }
+  

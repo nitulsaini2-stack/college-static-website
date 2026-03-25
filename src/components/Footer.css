@@ -1,0 +1,60 @@
+
+/* Footer.css */
+.footer {
+  background-color: #333; /* Dark background */
+  color: white;
+}
+
+.footer a {
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #007bff; /* Blue color on hover */
+}
+
+.footer .list-unstyled {
+  padding-left: 0;
+}
+
+.footer h5 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer form input {
+  border-radius: 0.25rem;
+}
+
+.footer form button {
+  border-radius: 0.25rem;
+}
+
+/* Add some spacing between columns on smaller screens */
+@media (max-width: 767px) {
+  .footer .col-md-3,
+  .footer .col-md-6 {
+    margin-bottom: 30px;
+  }
+}
+
+/* Responsive footer styling */
+@media (max-width: 768px) {
+  .footer .row {
+    text-align: center;
+  }
+
+  .footer form {
+    flex-direction: column;
+  }
+
+  .footer form input {
+    margin-bottom: 10px;
+  }
+
+  .footer form button {
+    width: 100%;
+  }
+}
