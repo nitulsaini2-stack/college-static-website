@@ -1,11 +1,11 @@
-import React,{useState,useEffect} from 'react';
-import { Tab, Row, Col, Nav, Form, Button } from 'react-bootstrap';
+import React,{useState} from 'react';
+import { Tab, Row, Col, Nav } from 'react-bootstrap';
 // import { FaFacebook, FaTwitter, FaLinkedin, FaInstagram } from 'react-icons/fa';
 // import { useLocation } from 'react-router-dom';
 import "./Admission.css"
 
 const AllCourses = ({path}) => {
-  const [key, setKey] = useState(path);
+  const [key] = useState(path);
   
   const courses = {
     engineering:{

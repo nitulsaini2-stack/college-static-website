@@ -1,5 +1,5 @@
 import React from 'react';
-import { Container, Row, Col, Carousel, Card } from "react-bootstrap";
+import { Container, Row, Col, Carousel } from "react-bootstrap";
 import { FaBookOpen, FaBullhorn, FaGlobeAmericas } from "react-icons/fa";
 import "./About.css"
 

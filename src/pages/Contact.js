@@ -8,7 +8,7 @@ const Contact = () => {
 <Container className="contact-container">
       <Row>
         <Col md={6} className="contact-map">
-          <img src="images/map.png" />
+          <img src="images/map.png" alt='Not upload'/>
         </Col>
         <Col md={6} className="contact-details">
           <h4>Contact Information</h4>

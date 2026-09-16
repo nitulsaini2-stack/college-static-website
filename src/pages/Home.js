@@ -5,7 +5,6 @@ import BoxesSection from '../components/BoxesSection';
 import CardSection from '../components/CardSection'; 
 import About from '../components/About';
 import WhyChooseUs from '../components/WhyChooseUs';
-import OurStudentsSay from "../components/OurStudentsSay";
 import UpcomingEvents from "../components/UpcomingEvents";
 
 const Home = () => {
@@ -27,11 +26,6 @@ const Home = () => {
         <Row>
           <WhyChooseUs />
         </Row>
-       {/*         
-        <Row>
-          <OurStudentsSay />
-        </Row> */}
-       
         <Row>
           <UpcomingEvents/>
         </Row>
